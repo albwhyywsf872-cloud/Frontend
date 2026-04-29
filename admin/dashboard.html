@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Blood Buddies</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div id="app" class="d-flex">
+        <!-- Sidebar -->
+        <aside class="sidebar shadow-sm">
+            <div class="sidebar-header">
+                <a href="../index.html" class="logo text-decoration-none">
+                    <i class="fa-solid fa-droplet text-theme me-2"></i>
+                    <span class="text-dark fw-bold">Blood<span class="text-theme">Buddies</span></span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="list-unstyled p-0">
+                    <li><a href="#dashboard" class="active" data-section="dashboard"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+                    <li><a href="#users" data-section="users"><i class="fa-solid fa-users"></i> Users</a></li>
+                    <li><a href="#donations" data-section="donations"><i class="fa-solid fa-heart-pulse"></i> Donations</a></li>
+                    <li><a href="#requests" data-section="requests"><i class="fa-solid fa-hand-holding-medical"></i> Requests</a></li>
+                    <li><a href="#campaigns" data-section="campaigns"><i class="fa-solid fa-bullhorn"></i> Campaigns</a></li>
+                    <li><a href="#blog" data-section="blog"><i class="fa-solid fa-newspaper"></i> Blog</a></li>
+                    <li><a href="#notifications" data-section="notifications"><i class="fa-solid fa-bell"></i> Notifications</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn-logout border-0 bg-transparent w-100 text-start px-4 py-3"><i class="fa-solid fa-right-from-bracket me-2"></i> Logout</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content flex-grow-1">
+            <header class="top-bar d-flex justify-content-between align-items-center px-4 py-3 bg-white border-bottom shadow-sm">
+                <div class="d-flex align-items-center">
+                    <button id="sidebarToggle" class="btn btn-link text-dark p-0 me-3 d-lg-none">
+                        <i class="fa-solid fa-bars fs-4"></i>
+                    </button>
+                    <h1 id="section-title" class="h4 mb-0 fw-bold text-dark">Dashboard Overview</h1>
+                </div>
+                <div class="user-profile d-flex align-items-center">
+                    <a href="../index.html" class="btn btn-outline-theme btn-sm rounded-pill me-3 d-none d-md-flex align-items-center">
+                        <i class="fa-solid fa-house me-1"></i> View Site
+                    </a>
+                    <div class="text-end me-3 d-none d-sm-block">
+                        <span id="adminName" class="d-block fw-bold text-dark small">Admin Name</span>
+                        <span class="text-muted extra-small">Administrator</span>
+                    </div>
+                    <div class="avatar shadow-sm">
+                        <img src="../images/user_1.jpg" alt="Admin" id="adminAvatar" class="rounded-circle" width="40" height="40">
+                    </div>
+                </div>
+            </header>
+
+            <div id="main-content" class="p-4">
+                <!-- Content will be injected here by admin.js -->
+                <div id="section-loading" class="text-center py-5">
+                    <div class="spinner-border text-theme" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-3 text-muted">Loading your dashboard...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal fade" id="adminModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="modalTitle">Modal Title</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                    <!-- Form Content -->
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-light px-4" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" id="modalSaveBtn" class="btn btn-theme px-4 text-white fw-bold shadow-sm">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+        <div id="liveToast" class="toast border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-medium">
+                    Hello, world! This is a toast message.
+                </div>
+                <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/router.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
