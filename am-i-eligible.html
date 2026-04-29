@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Can I Donate Blood? - Blood Buddies</title> 
+    <meta name="description" content="Review eligibility requirements and types of blood donations.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="./images/logo.png" alt="Blood Buddies" height="55">
+            </a>
+
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse mt-3 mt-lg-0" id="mainNav">
+                
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 main-menu fw-bold">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Blood Services</a>
+                        <ul class="dropdown-menu border-0 shadow animate__animated animate__fadeInUp rounded-3 overflow-hidden">
+                            <li><h6 class="dropdown-header text-uppercase small fw-bold text-muted">Actions</h6></li>
+                            <li><a class="dropdown-item py-2" href="donor.html"><i class="fa-solid fa-magnifying-glass me-2 text-theme"></i> Find a Donor</a></li>
+                            <li><a class="dropdown-item py-2" href="seeker.html"><i class="fa-solid fa-hand-holding-heart me-2 text-theme"></i> Request Blood</a></li>
+                            <li><a class="dropdown-item py-2" href="chat.html"><i class="fa-solid fa-comments me-2 text-theme "></i> Messages</a></li>
+                            
+                            <li><hr class="dropdown-divider"></li>
+                            
+                            <li><h6 class="dropdown-header text-uppercase small fw-bold text-muted">Learn</h6></li>
+                            <li><a class="dropdown-item py-2 active" href="am-i-eligible.html">Am I Eligible?</a></li>
+                            <li><a class="dropdown-item py-2" href="about-blood.html">What Is Blood?</a></li>
+                            <li><a class="dropdown-item py-2" href="blood-types.html">Blood Types</a></li>
+                            <li><a class="dropdown-item py-2" href="basics.html">Donation Basics</a></li>
+                            <li><a class="dropdown-item py-2" href="prepare-to-donate.html">Prepare to Donate</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Community</a>
+                        <ul class="dropdown-menu border-0 shadow animate__animated animate__fadeInUp rounded-3 overflow-hidden">
+                            <li><a class="dropdown-item py-2" href="campaigns.html">Our Campaigns</a></li>
+                            <li><a class="dropdown-item py-2" href="blog.html">Latest News (Blog)</a></li>
+                            <li><a class="dropdown-item py-2" href="games.html">Games Area</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2" href="about-us.html">About Us</a></li>
+                            <li><a class="dropdown-item py-2" href="team.html">Our Team</a></li>
+                            <li><a class="dropdown-item py-2" href="gallery.html">Photo Gallery</a></li>
+                            <li><a class="dropdown-item py-2" href="faq.html">FAQs</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-globe me-1 text-theme"></i> Lang
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow rounded-3 overflow-hidden">
+                            <li><a class="dropdown-item py-2 d-flex justify-content-between" href="index.html"><span>English</span><img src="https://flagcdn.com/w20/us.png" width="20"></a></li>
+                            <li><a class="dropdown-item py-2 d-flex justify-content-between" href="index-ar.html"><span style="font-family: 'Cairo', sans-serif;">العربية</span><img src="https://flagcdn.com/w20/eg.png" width="20"></a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex align-items-lg-center mt-3 mt-lg-0 flex-column flex-lg-row gap-3">
+                    <a href="login.html" class="text-dark text-decoration-none fw-semibold d-flex align-items-center me-lg-3 transition-hover">
+                        <i class="fa-regular fa-circle-user fs-5 me-2 text-theme"></i> Login
+                    </a>
+                    <a href="signup.html" class="btn btn-outline-theme fw-bold px-4 rounded-pill">Sign Up</a>
+                    <a href="contact.html" class="btn btn-theme text-white fw-bold px-4 rounded-pill shadow-sm">Contact</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+        <section class="page-header bg-secondary py-5 text-white text-center" style="background-image: url('images/home_1_slider_1.png'); background-size: cover; position: relative;">
+            <div class="overlay" style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.6);"></div>
+            <div class="container position-relative z-1 py-5">
+                <h1 class="fw-bold display-4" data-aos="fade-down">Donation Eligibility</h1> 
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                        <li class="breadcrumb-item active text-theme" aria-current="page">Eligibility</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+
+        <section class="donation-types-section py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 display-5 fw-bold">Can I Donate Blood?</h2>
+                
+                <p class="text-center text-muted mb-5 mx-auto" style="max-width: 800px;">
+                    To maximize the life-saving potential of every unit and deliver the right product to the right patient, blood donation centers may need to target specific donation types based on your blood type and eligibility.
+                </p>
+
+                <div class="row align-items-center mb-5 donation-item" data-aos="fade-up">
+                    <div class="col-md-6 order-md-1">
+                        <div class="donation-text p-4">
+                            <h3 class="h4 fw-bold mb-3">Whole Blood <i class="fa-solid fa-circle-info text-danger ms-2"></i></h3>
+                            <p class="small text-muted">The most common type of donation where about a pint of whole blood is collected.</p>
+                            
+                            <ul class="list-unstyled eligibility-list small">
+                                <li><strong>Age and Weight:</strong> You must be 16 years old and weigh at least 110 lbs.</li>
+                                <li><strong>Timing:</strong> Can donate every 56 days.</li>
+                                <li><strong>Ideal for:</strong> All blood types. Used to help trauma patients, surgical patients, and those with chronic illnesses.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-2">
+                        <img src="./images/whole-blood-donation.jpg" class="img-fluid rounded shadow-sm" alt="Whole Blood Donation Kit">
+                    </div>
+                </div>
+                
+                <div class="row align-items-center mb-5 donation-item reverse-layout" data-aos="fade-up">
+                    <div class="col-md-6 order-md-2">
+                        <div class="donation-text p-4">
+                            <h3 class="h4 fw-bold mb-3">Double Red Cells <i class="fa-solid fa-circle-info text-danger ms-2"></i></h3>
+                            <p class="small text-muted">A specialized process (apheresis) where a machine collects two units of red blood cells while returning plasma and platelets to the donor.</p>
+                            
+                            <ul class="list-unstyled eligibility-list small">
+                                <li><strong>Age and Weight:</strong> Must be 17 years old and meet specific height/weight requirements (e.g., males > 130 lbs, females > 150 lbs).</li>
+                                <li><strong>Timing:</strong> Can donate every 112 days.</li>
+                                <li><strong>Ideal for:</strong> Types O-, O+, A-, B- donors. Often used for accident victims and surgical patients.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-1">
+                        <img src="./images/double-red-cell-apheresis.jpg" class="img-fluid rounded shadow-sm" alt="Double Red Cell Apheresis Machine">
+                    </div>
+                </div>
+
+                <div class="row align-items-center mb-5 donation-item" data-aos="fade-up">
+                    <div class="col-md-6 order-md-1">
+                        <div class="donation-text p-4">
+                            <h3 class="h4 fw-bold mb-3">Platelets <i class="fa-solid fa-circle-info text-danger ms-2"></i></h3>
+                            <p class="small text-muted">An automated process (apheresis) to collect only platelets and sometimes plasma, returning the red cells.</p>
+                            
+                            <ul class="list-unstyled eligibility-list small">
+                                <li><strong>Age and Weight:</strong> Must be 17 years old and weigh at least 110 lbs.</li>
+                                <li><strong>Timing:</strong> Can donate every 7 days (up to 24 times a year).</li>
+                                <li><strong>Ideal for:</strong> Patients undergoing chemotherapy, organ transplants, and those with bleeding disorders.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 order-md-2">
+                        <img src="./images/platelet-apheresis-machine.jpg" class="img-fluid rounded shadow-sm" alt="Platelet Apheresis Setup">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="page-title bg-dark text-white text-center py-5" style="background-image: url('images/breadcrumb-bg.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-0">Am I Eligible?</h1>
+        <p class="lead">Understanding the basic requirements for blood donation.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center mb-5">
+                <h2 class="fw-bold mb-3">Basic Donor Eligibility Requirements</h2>
+                <div class="divider mx-auto"></div>
+                <p class="lead text-muted">To ensure the safety of both the donor and the patient, there are general criteria that must be met before donating blood.</p>
+            </div>
+        </div>
+
+        <div class="row text-center g-4">
+            <div class="col-md-3">
+                <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                    <i class="fa-solid fa-weight-scale fa-2x text-theme mb-3"></i>
+                    <h5 class="fw-bold">Weight</h5>
+                    <p class="small mb-0">Must weigh at least 50 kg (110 lbs).</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                    <i class="fa-solid fa-cake-candles fa-2x text-theme mb-3"></i>
+                    <h5 class="fw-bold">Age</h5>
+                    <p class="small mb-0">Generally 18 years or older (some locations accept 17 with parental consent).</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                    <i class="fa-solid fa-heart-pulse fa-2x text-theme mb-3"></i>
+                    <h5 class="fw-bold">Health</h5>
+                    <p class="small mb-0">Must be in good general health and feel well on the day of donation.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="p-4 border rounded shadow-sm h-100 bg-white">
+                    <i class="fa-solid fa-clock-rotate-left fa-2x text-theme mb-3"></i>
+                    <h5 class="fw-bold">Time Frame</h5>
+                    <p class="small mb-0">At least 56 days must have passed since your last whole blood donation.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="eligibility-faq bg-light section-padding">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-3">Eligibility Common Questions</h2>
+        <div class="divider mx-auto"></div>
+        <p class="lead mb-5 text-muted">Navigate common concerns that might affect your ability to donate.</p>
+
+        <a href="faq.html" class="btn btn-danger btn-lg mb-5">Read Full FAQs</a>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./images/tattoo-question.jpg" class="card-img-top" alt="Person with a tattoo">
+                    <div class="card-body">
+                        <h4 class="card-title h6 fw-bold">Did I get a tattoo?</h4>
+                        <p class="card-text small text-muted">Tattoo deferral is usually one year unless done in a licensed sterile facility.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./images/travel-question.jpg" class="card-img-top" alt="Two people talking">
+                    <div class="card-body">
+                        <h4 class="card-title h6 fw-bold">Did I recently travel?</h4>
+                        <p class="card-text small text-muted">Travel deferral depends on location; some high-risk areas require a waiting period.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./images/medication-question.jpg" class="card-img-top" alt="Pills in an orange container">
+                    <div class="card-body">
+                        <h4 class="card-title h6 fw-bold">Am I taking medication?</h4>
+                        <p class="card-text small text-muted">Most medications are fine, but some (like antibiotics) require a waiting period.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+        <section class="cant-donate-section py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h2 class="fw-bold display-6 mb-3">Can't Donate?</h2>
+                        <p class="lead text-muted mb-4">
+                            There are still many ways you can help save lives even if you aren't eligible to donate blood today.
+                        </p>
+                    </div>
+                    <div class="col-md-6 d-flex justify-content-end">
+                        <img src="./images/donation-bus.png" class="img-fluid me-3" alt="Donation Bus" style="max-height: 150px;">
+                        <img src="./images/volunteering.png" class="img-fluid me-3" alt="Volunteers" style="max-height: 150px;">
+                        <div class="p-3 bg-info text-white rounded text-center" style="max-height: 150px; width: 150px;">
+                            <i class="fa-solid fa-puzzle-piece fa-2x mb-2"></i>
+                            <h4 class="h6 fw-bold">Partner & Get Involved</h4>
+                            <p class="small mb-0">SAVING LIVES!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="footer-top section-padding">
+            <div class="container">
+                <div class="row g-4">
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <a href="index.html" class="footer-logo d-inline-block mb-4 bg-white p-3 rounded">
+                                <img src="./images/logo.png" alt="Logo" height="40">
+                            </a>
+                            <p class="text-white-50 mb-4">
+                                We are the world's largest and most trusted blood donation center. We have been working since 1973 with a prestigious vision to help patients.
+                            </p>
+                            <div class="social-links">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="widget-title">Quick Links</h5>
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="about-us.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+                                <li><a href="campaigns.html"><i class="fa-solid fa-angle-right"></i> Our Campaigns</a></li>
+                                <li><a href="donor.html"><i class="fa-solid fa-angle-right"></i> Find a Donor</a></li>
+                                <li><a href="seeker.html"><i class="fa-solid fa-angle-right"></i> Request Blood</a></li>
+                                <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i> Latest News</a></li>
+                                <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="widget-title">Latest Campaigns</h5>
+                            
+                            <div class="recent-post-item d-flex align-items-center mb-3">
+                                <div class="recent-img me-3">
+                                    <img src="./images/event_1.jpg" alt="Campaign" class="img-fluid rounded">
+                                </div>
+                                <div class="recent-text">
+                                    <h6 class="mb-1"><a href="campaign-single.html" class="text-white text-decoration-none">Blood Group Collection</a></h6>
+                                    <small class="text-theme"><i class="fa-regular fa-calendar me-1"></i> 12 Jan, 2025</small>
+                                </div>
+                            </div>
+
+                            <div class="recent-post-item d-flex align-items-center">
+                                <div class="recent-img me-3">
+                                    <img src="./images/event_2.jpg" alt="Campaign" class="img-fluid rounded">
+                                </div>
+                                <div class="recent-text">
+                                    <h6 class="mb-1"><a href="campaign-single.html" class="text-white text-decoration-none">Free Blood Checking</a></h6>
+                                    <small class="text-theme"><i class="fa-regular fa-calendar me-1"></i> 18 Feb, 2025</small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h5 class="widget-title">Subscribe Us</h5>
+                            <p class="text-white-50 small mb-3">Signup for our newsletter to get the latest news in your inbox.</p>
+                            
+                            <form class="newsletter-form mb-4">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="Email Address" required>
+                                    <button class="btn btn-theme" type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                                </div>
+                            </form>
+
+                            <div class="contact-info">
+                                <p class="mb-2 text-white-50"><i class="fa-solid fa-location-dot text-theme me-2"></i> 123 Tahrir Square, Cairo</p>
+                                <p class="mb-0 text-white-50"><i class="fa-solid fa-phone text-theme me-2"></i> +20 100 123 4567</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom py-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="mb-0 small text-white-50">&copy; 2025 <strong>Blood Buddies</strong>. All Rights Reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#" class="small text-white-50 text-decoration-none me-3">Privacy Policy</a>
+                            <a href="#" class="small text-white-50 text-decoration-none">Terms of Use</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
